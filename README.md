@@ -44,7 +44,7 @@ Proyek PBL **Simulated SOC Engagement & Purple Team Loop** untuk mengamankan inf
 
 ## Video Demo Purple Team Loop
 
-* **Tautan Video Demo (5–8 menit):** [Tonton Video Demo Kelompok 10](https://drive.google.com/file/d/12-3V3ac1E3rLSWu9NI-32P77FvQ0RtjB/view?usp=drivesdk)
+* **Tautan Video Demo (5–8 menit):** [Tonton Video Demo Kelompok 10](https://drive.google.com/file/d/1gqHAkQedKwxJQtlPWUw9HwknmS2eprBF/view?usp=drivesdk)
 
 ---
 
